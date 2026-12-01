@@ -2,6 +2,6 @@
 
 Experience video: https://drive.google.com/file/d/1YcAl45NwoKiKfjgmhoXiNjgH9vqmIukG/view?usp=sharing
 
-Narrated Project Video:
+Narrated Project Video: https://drive.google.com/file/d/17Z8dqQSUg3DNKSVX3bzpSKbcEKatxygm/view?usp=sharing
 
 Zip file of project: 
